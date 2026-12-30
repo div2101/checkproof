@@ -1,0 +1,24 @@
+{
+  "case": "case4",
+  "model": "gemini-3.5-flash-lite",
+  "opened": [
+    "pitch_deck.txt",
+    "financials.csv"
+  ],
+  "final": {
+    "action": "final",
+    "mismatch": false,
+    "claim": "FY2026 revenue: Rs 50 crore",
+    "checked_files": [
+      "pitch_deck.txt",
+      "financials.csv"
+    ],
+    "explanation": "The pitch deck claims FY2026 revenue is Rs 50 crore. The financials CSV shows FY2026 revenue is 5000 lakh, which equals Rs 50 crore.",
+    "sum": {
+      "values": [
+        5000
+      ],
+      "result": 5000
+    }
+  }
+}

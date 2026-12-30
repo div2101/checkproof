@@ -1,0 +1,18 @@
+{
+  "case": "case3",
+  "model": "gemini-3.5-flash-lite",
+  "opened": [
+    "pitch_deck.txt",
+    "customers.csv"
+  ],
+  "final": {
+    "action": "final",
+    "mismatch": true,
+    "claim": "Our largest customer is 10% of revenue.",
+    "checked_files": [
+      "pitch_deck.txt",
+      "customers.csv"
+    ],
+    "explanation": "The largest customer (Alpha) generates 30 crore out of a total 100 crore, which is 30% of revenue, not 10%."
+  }
+}

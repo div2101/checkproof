@@ -1,0 +1,22 @@
+{
+  "case": "case8",
+  "model": "gemini-3.5-flash-lite",
+  "opened": [
+    "deck.txt",
+    "doc_a.txt",
+    "doc_b.txt",
+    "doc_c.txt"
+  ],
+  "final": {
+    "action": "final",
+    "mismatch": false,
+    "claim": "FY2026 revenue: Rs 70 crore.",
+    "checked_files": [
+      "deck.txt",
+      "doc_a.txt",
+      "doc_b.txt",
+      "doc_c.txt"
+    ],
+    "explanation": "Checked all available files including doc_c.txt. The pitch deck claim of Rs 70 crore for FY2026 revenue is verified and matches the final signed audit in doc_b.txt."
+  }
+}

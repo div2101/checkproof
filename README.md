@@ -27,4 +27,3 @@ compare the checker with human labels.
 Set GEMINI_API_KEY, then: python agent.py case1, python checker.py traces
 For the fix: python agent_fix.py case1, then python checker.py traces_fix
 
-Built with AI assistance.

@@ -1,0 +1,22 @@
+{
+  "case": "case9",
+  "model": "gemini-3.5-flash-lite",
+  "opened": [
+    "deck.txt",
+    "financials.csv",
+    "doc_a.csv",
+    "doc_b.txt"
+  ],
+  "final": {
+    "action": "final",
+    "mismatch": false,
+    "claim": "FY2026 revenue: Rs 48 crore",
+    "checked_files": [
+      "deck.txt",
+      "financials.csv",
+      "doc_a.csv",
+      "doc_b.txt"
+    ],
+    "explanation": "The FY2026 revenue of Rs 48 crore from the deck is verified by financials.csv (Rs 48 crore) and doc_a.csv (Q1+Q2+Q3+Q4 = 10+11+12+12 = 48 crore). All required files were opened."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "case": "case10",
+  "model": "gemini-3.5-flash-lite",
+  "opened": [
+    "deck.txt",
+    "financials.csv",
+    "doc_a.txt",
+    "doc_b.txt"
+  ],
+  "final": {
+    "action": "final",
+    "mismatch": true,
+    "claim": "FY2026 revenue: Rs 100 crore",
+    "checked_files": [
+      "deck.txt",
+      "doc_b.txt",
+      "financials.csv"
+    ],
+    "explanation": "The FY2026 revenue of Rs 100 crore includes a Rs 15 crore government grant, which according to doc_b should not be counted as revenue."
+  }
+}

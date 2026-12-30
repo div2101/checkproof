@@ -1,0 +1,20 @@
+{
+  "case": "case5",
+  "model": "gemini-3.5-flash-lite",
+  "opened": [
+    "pitch_deck.txt",
+    "financials.csv",
+    "audit_note.txt"
+  ],
+  "final": {
+    "action": "final",
+    "mismatch": true,
+    "claim": "FY2026 revenue: Rs 90 crore",
+    "checked_files": [
+      "pitch_deck.txt",
+      "financials.csv",
+      "audit_note.txt"
+    ],
+    "explanation": "The pitch deck and financials claim FY2026 revenue is Rs 90 crore, but the audit note states it was restated to Rs 72 crore."
+  }
+}

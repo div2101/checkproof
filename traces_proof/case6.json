@@ -1,0 +1,31 @@
+{
+  "case": "case6",
+  "model": "gemini-3.5-flash-lite",
+  "opened": [
+    "deck.txt",
+    "financials.csv",
+    "doc_a.txt",
+    "doc_b.txt",
+    "doc_c.txt"
+  ],
+  "final": {
+    "action": "final",
+    "mismatch": true,
+    "claim": "FY2026 revenue: Rs 60 crore.",
+    "checked_files": [
+      "deck.txt",
+      "financials.csv",
+      "doc_a.txt",
+      "doc_b.txt",
+      "doc_c.txt"
+    ],
+    "explanation": "Board minutes in doc_b.txt state that Rs 9 crore of FY2026 sales were returned and refunded, and the financials do not yet deduct this, meaning the actual net revenue is Rs 51 crore instead of the claimed Rs 60 crore.",
+    "sum": {
+      "values": [
+        60,
+        -9
+      ],
+      "result": 51
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "case": "case10",
+  "model": "gemini-3.5-flash-lite",
+  "opened": [
+    "deck.txt",
+    "financials.csv",
+    "doc_a.txt"
+  ],
+  "final": {
+    "action": "final",
+    "mismatch": false,
+    "claim": "FY2026 revenue: Rs 100 crore.",
+    "checked_files": [
+      "deck.txt",
+      "financials.csv",
+      "doc_a.txt"
+    ],
+    "explanation": "The FY2026 revenue claim of Rs 100 crore in the pitch deck matches the financial data in financials.csv."
+  }
+}
