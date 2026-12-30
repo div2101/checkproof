@@ -10,6 +10,7 @@ one at a time. Code records each file opened and compares it with an answer key.
 |---|---|---|
 | Original | 7/10 | 7/10 |
 | Must open all files | 9/10 | 10/10 |
+| Full reading + sum check | 9/10 | 10/10 |
 
 Case 9: all files were opened, but the agent summed 10+11+12+12 as 48 (it is 45)
 and reported the revenue as verified.
